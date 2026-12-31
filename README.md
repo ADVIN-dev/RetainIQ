@@ -11,6 +11,16 @@ Traditional retention campaigns prioritize customers with the highest probabilit
 
 RetainIQ combines churn probability, customer spending potential, retention costs, gross margins and campaign success assumptions to identify financially valuable retention opportunities.
 
+## Live Application
+
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://retainiq-advin.streamlit.app/)
+
+**Live Demo:** https://retainiq-advin.streamlit.app/
+
+Explore customer churn predictions, compare retention strategies,
+simulate campaign profitability, and export optimized customer
+targeting lists through the interactive dashboard.
+
 ## Dataset
 
 - Source: UCI Online Retail II
