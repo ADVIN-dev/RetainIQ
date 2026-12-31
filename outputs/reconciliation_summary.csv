@@ -1,0 +1,5 @@
+Stage,Rows,Revenue_GBP
+Raw dataset,1067371,19287250.5680
+Excluded records,269556,2997259.2800
+Clean dataset,797815,16289991.2880
+Reconciliation difference,0,-0.0000

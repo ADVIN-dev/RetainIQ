@@ -1,0 +1,8 @@
+Reason,Rows_Removed,Revenue_Removed_GBP
+Missing customer ID,243007,2638958.1800
+Exact duplicate,26479,358301.1000
+Invalid invoice date,0,0.0000
+Negative price,0,0.0000
+Zero price,70,0.0000
+Zero quantity,0,0.0000
+Positive quantity on cancellation invoice,0,0.0000

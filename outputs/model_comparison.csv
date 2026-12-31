@@ -1,0 +1,3 @@
+Model,PR_AUC,AveragePrecision,ROC_AUC,BrierScore
+Logistic Regression,0.718006,0.718273,0.757194,0.200984
+Recency Baseline,0.663165,0.604446,0.659075,0.243408
